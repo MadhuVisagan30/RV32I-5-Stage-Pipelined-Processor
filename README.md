@@ -2,12 +2,12 @@
 
 A five-stage pipelined RISC-V processor implemented in Verilog, with datapath, control, pipeline registers, forwarding, hazard handling, and instruction-level simulation tests.
 
-## Pipeline architecture
+## Pipeline Architecture
 
-![Five-stage RISC-V pipeline architecture](assets/architecture.pdf)
+[View the Five-Stage RISC-V Pipeline Architecture (PDF)](assets/architecture.pdf)
 
-The diagram summarizes the IF, ID, EX, MEM, and WB stages, the pipeline-register boundaries, and the shared hazard/forwarding logic. It is a conceptual view of the submitted RTL.
-
+The diagram summarizes the IF, ID, EX, MEM, and WB stages,
+pipeline-register boundaries, and shared hazard/forwarding logic.
 ## Architecture
 
 1. IF — Instruction Fetch

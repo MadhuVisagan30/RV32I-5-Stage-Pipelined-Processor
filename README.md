@@ -41,6 +41,19 @@ The submitted ModelSim transcript reports 38 instruction checks passing, coverin
 
 The transcript reports zero faulty instructions and ends with `No errors encountered, congratulations!`.
 
+## Simulation Results
+
+### ModelSim RTL Simulation
+
+![RV32I Processor Simulation](Verification/waveform.png)
+
+The waveform illustrates processor execution, memory
+interface activity, and write-back operations.
+
+- Simulation tool: ModelSim
+- Faulty instruction count: 0
+- Verification: Instruction-level testbench
+
 ## FPGA synthesis status
 
 - Tool: Intel Quartus Prime 20.1.1 Lite

@@ -55,7 +55,6 @@ This project is therefore documented as simulation-verified and successfully syn
 
 - `code/` — Verilog RTL, instruction test program, and memory image
 - `Testbench/tb.v` — simulation testbench
-- `Verification/msim_transcript` — submitted ModelSim transcript
 - `assets/architecture.pdf` — supplied architecture document
 - `output_files/` — selected Quartus reports
 - `pl_riscv_cpu.qpf`, `pl_riscv_cpu.qsf` — Quartus project files

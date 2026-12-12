@@ -4,7 +4,7 @@ A five-stage pipelined RISC-V processor implemented in Verilog, with datapath, c
 
 ## Pipeline architecture
 
-![Five-stage RISC-V pipeline architecture](assets/riscv_pipeline_architecture.png)
+![Five-stage RISC-V pipeline architecture](assets/architecture.png)
 
 The diagram summarizes the IF, ID, EX, MEM, and WB stages, the pipeline-register boundaries, and the shared hazard/forwarding logic. It is a conceptual view of the submitted RTL.
 
